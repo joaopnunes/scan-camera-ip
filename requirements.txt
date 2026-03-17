@@ -1,0 +1,1 @@
+# Nenhuma lib externa necessária (usa libs nativas do Python)
